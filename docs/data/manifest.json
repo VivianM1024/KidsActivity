@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-30T23:25:37.721892+00:00",
+  "last_updated": "2026-12-07T23:55:18.034393+00:00",
   "venue_count": 21,
-  "activity_count": 10009,
+  "activity_count": 10076,
   "venues_by_type": {
     "park_district": 17,
     "library": 3,
     "museum": 1
   },
   "activities_by_type": {
-    "park_district": 9689,
-    "library": 320
+    "park_district": 9773,
+    "library": 303
   }
 }
